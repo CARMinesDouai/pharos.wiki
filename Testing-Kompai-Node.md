@@ -4,7 +4,7 @@ In this tutorial you will be able to get the laser and odometry data from a Robu
 
 1.  Robulab charged and switched on.
 2.  Laptop with Ubuntu 14.04
-3.  ROS Indigo installed on laptop (Read: [How to install ROS Indigo in Ubuntu 14.04][1])
+3.  ROS Indigo installed on laptop (Read: [How to install ROS Indigo in Ubuntu 14.04](http://wiki.ros.org/indigo/Installation/Ubuntu))
 4.  Your `.bashrc` file you should look like this:
     
         source /opt/ros/indigo/setup.bash
@@ -14,7 +14,7 @@ In this tutorial you will be able to get the laser and odometry data from a Robu
         ROS_MASTER_URI=http://localhost:11311
         
 
-5.  PhaROS installed (Read: [How to Install PhaROS][2]).
+5.  PhaROS installed (Read: [How to Install PhaROS](https://github.com/CARMinesDouai/pharos/wiki/Install-PhaROS)).
 
 6.  Robot should be unplugged and free to move.
 
