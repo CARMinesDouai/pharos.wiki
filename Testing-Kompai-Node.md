@@ -36,8 +36,8 @@ In this tutorial you will be able to get the laser and odometry data from a Robu
             project: 'Robulab'; 
             configurationOf: 'PureROS'; 
             load.
-        ((Smalltalk at: #ConfigurationOfPureROS) 
-            project version: #bleedingEdge) load: {'kompai'}.
+        (#ConfigurationOfPureROS asClass project
+            version: #bleedingEdge) load: {'kompai'}.
         
 
 ## Test
