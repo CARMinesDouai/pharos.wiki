@@ -29,24 +29,6 @@ In this tutorial you will be able to get the laser and odometry data from a Robu
     
         $ rosrun newimage edit
         
-
-3.  For ease Proxy (de)activation and Process cleaning (stoping & terminating PhaROS nodes), we recommend you to install the CAR shortcuts workspace: open a workspace, copy&paste the following script, select it completely and Do-it:
-    
-        Gofer new smalltalkhubUser: 'PabloEstefo' 
-            project: 'ExperimentUtils'; 
-            package: 'Experiment-Utils'; 
-            load. 
-        (Smalltalk at: #EUWorkspace) open.
-        
-
-4.  It will open a new workspace titled *CAR Utils* that will have the following shortcuts:
-    
-    *   `ProxySwitch on` to activate HTTP proxy
-    
-    *   `ProxySwitch off` to deactivate it
-    
-    *   `ProcessesCleaner clean` to terminate all non-critical processes. This will terminate any PhaROS node running. It is useful when you edit some script and want to relaunch it.
-
 5.  Then install the required software for controlling Robulab robot by selecting and Do-it the following script on an empty workspace:
     
         Gofer it  
