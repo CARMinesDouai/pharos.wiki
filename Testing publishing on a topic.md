@@ -1,11 +1,15 @@
 1. Create a fresh image
   ```bash
-  pharos create dummy
+  $ pharos create dummy
   ```
 
 2. Turn off proxy by 
   ```smalltalk
-  NetworkSystemSettings useHTTPProxy: false`
+  ProxySwitch off
+  ```
+  or
+  ```smalltalk
+  NetworkSystemSettings useHTTPProxy: false
   ```
 
 3. Write the following script
@@ -21,7 +25,7 @@
   15 timesRepeat: [
       1 second wait.
       publisher send: [:string | 
-          string data: 'Sale leoooon!'.
+          string data: 'You are receiving data :-)'.
           self log: 'ping'.
       ].
       self log: '  pong'.
