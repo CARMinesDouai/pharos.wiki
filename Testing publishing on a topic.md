@@ -22,14 +22,14 @@
 
   1 second wait. "sometimes giving one second before start publishing makes it work."
 
-  15 timesRepeat: [
+  [
       1 second wait.
       publisher send: [:string | 
           string data: 'You are receiving data :-)'.
           self log: 'ping'.
       ].
       self log: '  pong'.
-  ].
+  ] repeat.
   ```
 
 4. Then execute it in a workspace: `DummyPackage new scriptTest`. It will start appearing 'pong' on the terminal you are running pharo.
