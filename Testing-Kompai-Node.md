@@ -30,6 +30,7 @@ In this tutorial you will be able to get the laser and odometry data from a Robu
     $ rosrun newimage edit
     ```    
 5.  Then install the required software for controlling Robulab robot by selecting and Do-it the following script on an empty workspace:
+
     ```smalltalk
     Gofer it  
         smalltalkhubUser: 'CAR' 
@@ -51,6 +52,7 @@ In this tutorial you will be able to get the laser and odometry data from a Robu
     1.  On the CAR Utils workspace, select and Do-it `ProxySwith off` to deactivate HTTP Proxy
     
     2.  Write in a workspace & Do-it the following script:
+
     ```smalltalk
     PureROSKompai new scriptKompai1
     ```
