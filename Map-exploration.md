@@ -119,7 +119,7 @@ Running exploration master involves running several nodes, then we will provide 
     ```bash
         rosrun rviz rviz
     ```
-
+[[img/map-robulab.png]]
 
 
 1. Start explore & movebase
