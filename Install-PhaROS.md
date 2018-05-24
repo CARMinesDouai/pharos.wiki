@@ -1,14 +1,9 @@
-1. Install Ubuntu 14.04 64bits
-1. Install curl
-
-   ```bash
-   sudo apt-get install curl
-   ```
-1. Install ROS Indigo
+1. Install Ubuntu 16.04 64bits
+1. Install ROS Kinetic
 1. Install PhaROS
 
    ```bash
-   curl http://car.mines-douai.fr/scripts/PhaROS | bash
+   curl http://car.imt-lille-douai.fr/scripts/PhaROSForKinetic | bash
    ```
 1. Test the installation
 
