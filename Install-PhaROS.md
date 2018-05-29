@@ -3,7 +3,11 @@
 1. Install PhaROS
 
    ```bash
+   # flavor Pharo5 32bits
    curl http://car.imt-lille-douai.fr/scripts/PhaROS | bash
+
+   # flavor Pharo6 64bits (for adventurous hackers ;-))
+   curl http://car.imt-lille-douai.fr/scripts/PhaROS6 | bash
    ```
 1. Test the installation
 
