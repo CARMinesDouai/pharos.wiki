@@ -3,7 +3,7 @@
 1. Install PhaROS
 
    ```bash
-   curl http://car.imt-lille-douai.fr/scripts/PhaROSForKinetic | bash
+   curl http://car.imt-lille-douai.fr/scripts/PhaROS | bash
    ```
 1. Test the installation
 
